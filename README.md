@@ -1,7 +1,5 @@
 # DoS in Action: Comparing the Effectiveness of Four Common Attacks
 
-**Rider University | CYB 260 – Network Defense and Countermeasures | Spring 2025**
-
 ## Project Overview
 
 This collaborative cybersecurity research project examined the impact of four Denial-of-Service (DoS) attack scenarios on web server availability. Our team evaluated differences in packet volume, packet loss, duration, and website responsiveness.
